@@ -31,9 +31,9 @@ export function Footer() {
               consulting.
             </p>
             <p className="mt-4 font-[family-name:var(--font-body)] text-[0.8125rem] text-nexis-muted">
-              Nexis Digital Ltd.
+              Nexis IT L.L.C-FZ
               <br />
-              EU-Based Company
+              UAE-Based Company
             </p>
           </div>
 
