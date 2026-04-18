@@ -43,6 +43,9 @@ export function Navbar() {
         NEX
         <span className="text-nexis-green">[</span>IS
         <span className="text-nexis-green">]</span>
+        <span className="ml-1.5 inline-block align-top text-[0.55em] font-bold tracking-wider text-nexis-green">
+          HK
+        </span>
       </a>
 
       {/* Desktop nav */}

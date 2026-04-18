@@ -24,6 +24,9 @@ export function Footer() {
             <span className="font-[family-name:var(--font-heading)] text-2xl font-bold uppercase tracking-tight">
               NEX<span className="text-nexis-green">[</span>IS
               <span className="text-nexis-green">]</span>
+              <span className="ml-1.5 inline-block align-top text-[0.55em] font-bold tracking-wider text-nexis-green">
+                HK
+              </span>
             </span>
             <p className="mt-4 font-[family-name:var(--font-body)] text-[0.8125rem] leading-relaxed text-nexis-gray">
               Full-cycle digital partner for businesses that need precision
@@ -136,7 +139,7 @@ export function Footer() {
         {/* Bottom bar */}
         <div className="mt-12 border-t border-nexis-border-light pt-6 flex flex-col sm:flex-row items-center justify-between gap-4">
           <span className="font-[family-name:var(--font-body)] text-xs text-nexis-muted">
-            © 2026 NEXIS | All rights reserved
+            © 2026 NEXIS Hong Kong | All rights reserved
           </span>
           <div className="flex items-center gap-4">
             <a
