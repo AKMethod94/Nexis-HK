@@ -41,9 +41,9 @@ export function Footer() {
             <p className="mt-3 flex items-start gap-2 font-[family-name:var(--font-body)] text-[0.8125rem] text-nexis-muted">
               <MapPin size={14} className="mt-0.5 shrink-0" />
               <span>
-                Unit 1203, 12/F, Tower 1, Admiralty Centre,
+                Unit 308, 3/F., Chevalier House,
                 <br />
-                18 Harcourt Road, Admiralty, Hong Kong
+                45-51 Chatham Road South, Tsim Sha Tsui, Hong Kong
               </span>
             </p>
           </div>
