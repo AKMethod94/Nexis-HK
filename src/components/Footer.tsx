@@ -1,4 +1,4 @@
-import { Mail, Linkedin, Github } from "lucide-react";
+import { Mail, Linkedin, Github, Phone, MapPin } from "lucide-react";
 
 const serviceLinks = [
   { label: "Software Development", href: "#services" },
@@ -31,9 +31,17 @@ export function Footer() {
               consulting.
             </p>
             <p className="mt-4 font-[family-name:var(--font-body)] text-[0.8125rem] text-nexis-muted">
-              Nexis IT L.L.C-FZ
+              Nexis IT Limited
               <br />
-              UAE-Based Company
+              Hong Kong-Based Company
+            </p>
+            <p className="mt-3 flex items-start gap-2 font-[family-name:var(--font-body)] text-[0.8125rem] text-nexis-muted">
+              <MapPin size={14} className="mt-0.5 shrink-0" />
+              <span>
+                Unit 1203, 12/F, Tower 1, Admiralty Centre,
+                <br />
+                18 Harcourt Road, Admiralty, Hong Kong
+              </span>
             </p>
           </div>
 
@@ -83,11 +91,20 @@ export function Footer() {
             <ul className="space-y-3">
               <li>
                 <a
-                  href="mailto:hello@nexis.dev"
+                  href="mailto:hello@nexis-hk.com"
                   className="flex items-center gap-2 font-[family-name:var(--font-body)] text-[0.8125rem] text-nexis-gray transition-colors duration-200 hover:text-nexis-green"
                 >
                   <Mail size={14} />
-                  hello@nexis.dev
+                  hello@nexis-hk.com
+                </a>
+              </li>
+              <li>
+                <a
+                  href="tel:+85230001234"
+                  className="flex items-center gap-2 font-[family-name:var(--font-body)] text-[0.8125rem] text-nexis-gray transition-colors duration-200 hover:text-nexis-green"
+                >
+                  <Phone size={14} />
+                  +852 3000 1234
                 </a>
               </li>
               <li>

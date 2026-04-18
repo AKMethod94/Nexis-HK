@@ -17,23 +17,25 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "NEXIS — Software Development, Design & IT Consulting",
+  metadataBase: new URL("https://nexis-hk.com"),
+  title: "NEXIS Hong Kong — Software Development, Design & IT Consulting",
   description:
-    "Full-cycle digital partner for businesses that need precision engineering — from analytics to architecture, from interface to infrastructure.",
+    "Hong Kong branch of NEXIS. Full-cycle digital partner for businesses that need precision engineering — from analytics to architecture, from interface to infrastructure.",
   keywords: [
-    "software development",
+    "software development Hong Kong",
     "UI/UX design",
-    "IT consulting",
+    "IT consulting Hong Kong",
     "product analytics",
     "web development",
     "mobile development",
   ],
   openGraph: {
-    title: "NEXIS — Software Development, Design & IT Consulting",
+    title: "NEXIS Hong Kong — Software Development, Design & IT Consulting",
     description:
-      "Full-cycle digital partner for businesses that need precision engineering.",
+      "Hong Kong branch of NEXIS. Full-cycle digital partner for businesses that need precision engineering.",
     type: "website",
-    locale: "en_US",
+    locale: "en_HK",
+    url: "https://nexis-hk.com",
   },
 };
 
@@ -43,7 +45,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en-HK">
       <body
         className={`${spaceGrotesk.variable} ${jetbrainsMono.variable} antialiased`}
       >
